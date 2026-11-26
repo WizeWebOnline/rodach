@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roda do Campo Harmônico · De Tecla em Tecla</title>
+<style>
+:root{--bg:#f2f5fb;--cd:#fff;--tx:#13203c;--mu:#5a6a88;--bd:#c8d2e6;--T:#0a86cc;--S:#1a9a50;--D:#d98200;--X:#d02c68;--ac:#0a86cc;--k:#fff;--kb:#1b2438;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1226;--cd:#141d38;--tx:#eaf0ff;--mu:#8d9bbd;--bd:#2a3760;--T:#4cc3ff;--S:#6fd98f;--D:#ffb347;--X:#ff5c8a;--ac:#4cc3ff;--k:#e8edf8;--kb:#0a0f1f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1226;--cd:#141d38;--tx:#eaf0ff;--mu:#8d9bbd;--bd:#2a3760;--T:#4cc3ff;--S:#6fd98f;--D:#ffb347;--X:#ff5c8a;--ac:#4cc3ff;--k:#e8edf8;--kb:#0a0f1f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 "Trebuchet MS",system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:14px 14px 40px}
+h1{font:800 21px/1.2 Georgia,serif;margin:6px 0 2px}h2{font:700 15px Georgia,serif;margin:20px 0 8px;color:var(--mu)}
+.mu,.su{color:var(--mu);font-size:14px;margin:4px 0}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:8px 0}.lg b{font-weight:600}.lg b:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:5px}
+#wh{width:100%;height:auto;display:block;touch-action:manipulation}
+.nd{color:var(--T);cursor:pointer}.nd.S{color:var(--S)}.nd.D{color:var(--D)}
+.nd circle{fill:var(--cd);stroke:currentColor;stroke-width:3;transition:.15s}.nd.on circle{fill:color-mix(in srgb,currentColor 32%,var(--cd))}
+.nd.pl circle{animation:p 1s infinite}@keyframes p{50%{stroke-width:8}}@media(prefers-reduced-motion:reduce){.nd.pl circle{animation:none;stroke-width:7}}
+.nd text{fill:var(--tx);text-anchor:middle;pointer-events:none}.n{font:800 17px sans-serif}.r{font:600 10px sans-serif;fill:currentColor!important}
+.cm{font:800 24px sans-serif;text-anchor:middle}.cs{font:600 10px sans-serif;text-anchor:middle}.ft{font:600 10px sans-serif;fill:var(--X);text-anchor:middle}
+#pn{position:relative;height:150px;margin:8px 0;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.w{position:absolute;top:0;height:100%;background:var(--k);border:1px solid var(--bd);border-radius:0 0 6px 6px;box-sizing:border-box}
+.b{position:absolute;top:0;height:60%;background:var(--kb);border-radius:0 0 4px 4px;z-index:2}
+.w.on{background:color-mix(in srgb,var(--ac) 60%,var(--k))}.b.on{background:var(--ac)}
+.w i{position:absolute;bottom:4px;left:3px;font:10px sans-serif;color:#667}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+button,select{font:inherit;color:var(--tx);background:var(--cd);border:1px solid var(--bd);border-radius:10px;padding:9px 13px}
+button.sel{background:var(--tx);color:var(--bg);font-weight:700}button.pri{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:700}
+select{width:100%}label{font-size:14px;display:flex;gap:8px;align-items:center}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:6px 14px 14px;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.ch{border:1px solid var(--bd);border-radius:8px;padding:3px 9px;font-size:13px}
+.ch.dn{background:color-mix(in srgb,var(--S) 30%,var(--cd))}.ch.cu{border-color:var(--ac);border-width:2px;font-weight:700}.ch.x{border-color:var(--X);color:var(--X)}
+#tg{border:2px solid var(--bd);border-radius:12px;padding:10px;text-align:center;margin:10px 0}#tg.fg{border-color:var(--S)}#tg.fr{border-color:var(--X)}
+.big{font:800 40px/1.1 sans-serif}#tg small{color:var(--mu)}.ch.T{border-color:var(--T)}.ch.S{border-color:var(--S)}.ch.D{border-color:var(--D)}.ch i{font-style:normal;font-size:10px;opacity:.8;margin-left:4px}.ch{font-size:15px;padding:4px 10px}#cb{font-weight:700;color:var(--D);min-height:22px;text-align:center}#wn{background:color-mix(in srgb,var(--D) 25%,var(--cd));border:1px solid var(--D);border-radius:10px;padding:8px 12px;font-size:14px;margin:10px 0}button{min-height:44px}#L,#R{display:contents}.br{font:700 13px Georgia,serif;letter-spacing:.04em;color:var(--ac);margin:2px 0}footer{margin-top:32px;padding-top:14px;border-top:1px solid var(--bd);color:var(--mu);font-size:13px;text-align:center;line-height:1.6}footer b{color:var(--tx)}@media(max-width:400px){h1{font-size:19px}.big{font-size:34px}#md button,#tn button{padding:8px 11px}}@media(min-width:1000px){main{max-width:1280px;padding:28px 40px 60px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(380px,.9fr);column-gap:56px;align-items:start}main>.br,main>h1,main>.su,main>#wn,main>footer{grid-column:1/-1}h1{font-size:30px}.su{font-size:16px}#L{display:block;position:sticky;top:20px}#R{display:block}#R>h2:first-child{margin-top:0}#wh{max-width:620px;max-height:calc(100vh - 400px);margin:0 auto}#pn{height:170px}.lg{justify-content:center;font-size:14px}.card{margin-top:24px;padding:8px 20px 20px}#R button{padding:10px 16px}button{cursor:pointer}button:hover{border-color:var(--ac)}.w,.b{cursor:pointer}.nd:hover circle{stroke-width:5}.ch{font-size:16px}#tg{padding:16px}.big{font-size:48px}}@media(min-width:1500px){main{max-width:1480px}}@media(min-width:600px) and (max-width:999px){main{max-width:760px;padding:22px 28px 50px}h1{font-size:26px}#wh{max-width:560px;max-height:calc(100vh - 140px);margin:0 auto}#pn{height:190px}.lg{justify-content:center;font-size:14px}.card{padding:8px 20px 20px}.big{font-size:46px}.ch{font-size:16px}button{min-height:48px}}@media(min-width:1000px) and (max-height:820px){#wh{max-height:calc(100vh - 320px)}#pn{height:130px}.mu{font-size:13px}}@media(pointer:coarse) and (min-width:600px){button{min-height:48px}}@media(orientation:landscape) and (max-height:500px) and (min-width:600px){main{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,1fr);column-gap:24px;align-items:start;max-width:none;padding:10px 20px 30px}h1{font-size:18px;margin:0}.su{display:none}#L{display:block;position:sticky;top:8px}#R{display:block}#R>h2:first-child{margin-top:0}#wh{max-width:none;max-height:calc(100vh - 150px)}#pn{height:90px}.lg{font-size:12px;margin:2px 0}#L .mu{display:none}}
+</style></head><body><main>
+<div class="br">♪ De Tecla em Tecla</div><h1 id="ti"></h1><p class="su">Roda do campo harmônico e treino com teclado MIDI</p><div id="wn" hidden>Você está no navegador do Instagram, que pode bloquear o teclado USB. Toque nos três pontinhos e escolha abrir no Chrome.</div>
+<div id="L"><div class="lg"><b style="--c:var(--T)">Tônica</b><b style="--c:var(--S)">Subdominante</b><b style="--c:var(--D)">Dominante</b><b style="--c:var(--X)">Fora do campo</b></div>
+<svg id="wh" viewBox="0 0 360 366"></svg>
+<div id="pn"></div>
+<p class="mu">Sem teclado? Toque nas teclas para ligar ou desligar notas. Não sabe o acorde? Toque nele na roda.</p>
+<div class="row"><button id="rl">Soltar notas</button></div>
+<label><input type="checkbox" id="snd" checked> Som do app (desligue se o seu teclado tem som próprio)</label>
+</div><div id="R"><h2>Campo harmônico</h2><div id="md" class="row"></div>
+<h2>Tom</h2><div id="tn" class="row"></div>
+<h2>Teclado MIDI</h2><div id="ms" class="mu"></div>
+<h2>Acordes</h2><div id="ex" class="row"></div>
+<section class="card"><h2>Exercícios</h2><div id="lv" class="row"></div><p id="ld" class="mu"></p>
+<select id="sl"></select><div class="row"><button id="go" class="pri">Começar</button></div>
+<label><input type="checkbox" id="hn" checked> Mostrar dica (nome do acorde e lugar na roda)</label>
+<label><input type="checkbox" id="rk"> Tom aleatório a cada rodada</label><div id="gm"></div></section>
+<section class="card"><h2>Progressão</h2><div class="row"><button id="pp">Ouvir</button><button id="pc">Limpar</button></div>
+<div id="lg" class="chips"><span class="mu">Os acordes que você tocar aparecem aqui.</span></div></section></div><footer>Um projeto <b>De Tecla em Tecla</b><br>Desenvolvido por <b>Roger Bastos</b> · <b>WizeWeb</b></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const NS=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],NF=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'];
+const TK=['C','Db','D','Eb','E','F','F#','G','Ab','A','Bb','B'];
+const SC={maj:[0,2,4,5,7,9,11],nat:[0,2,3,5,7,8,10],har:[0,2,3,5,7,8,11],mel:[0,2,3,5,7,9,11]};
+const MN={maj:'Maior',nat:'Menor natural',har:'Menor harmônico',mel:'Menor melódico'};
+const Q={'0,4,7':['',''],'0,3,7':['m',''],'0,3,6':['dim','°'],'0,4,8':['aug','+'],'0,4,7,10':['7','7'],'0,4,7,11':['M7','7M'],'0,3,7,10':['m7','7'],'0,3,6,10':['ø','ø'],'0,3,6,9':['°7','°7'],'0,3,7,11':['mM7','7M'],'0,4,8,11':['M7#5','7M(#5)'],'0,5,7':['sus4',''],'0,2,7':['sus2','']};
+const RN=['I','II','III','IV','V','VI','VII'],FNL={T:'tônica',S:'subdominante',D:'dominante'},ORD=[0,4,1,5,2,6,3];
+let st={mode:'maj',tonic:0,ext:4},lv=1,xi=0,g=null,last='',LG=[],lt,AC;
+const virt=new Set(),midi=new Set(),vo={};
+const fnOf=d=>(st.mode=='maj'?'TSTSDTD':'TSTSDSD')[d];
+const flats=()=>st.mode=='maj'?[1,3,5,8,10].includes(st.tonic):[0,2,3,5,7,8,10].includes(st.tonic);
+const nm=p=>(flats()?NF:NS)[p];
+const held=()=>[...new Set([...virt,...midi])].sort((a,b)=>a-b);
+function field(e=st.ext){const sc=SC[st.mode].map(x=>(x+st.tonic)%12);return[0,1,2,3,4,5,6].map(d=>{const n=[0,2,4,6].slice(0,e==3?3:4).map(k=>sc[(d+k)%7]),r=n[0],iv=n.map(x=>(x-r+12)%12),q=Q[iv.join()]||['?','?'];return{d,root:r,pcs:n,name:nm(r)+q[0],rom:(iv[1]==3?RN[d].toLowerCase():RN[d])+q[1]}})}
+const vc=p=>{const o=[48+p[0]];for(let i=1;i<p.length;i++){let n=48+p[i];while(n<=o[i-1])n+=12;o.push(n)}return o};
+/* áudio */
+function ac(){if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state=='suspended')AC.resume();return AC}
+function on(n,v=.8){if(!$('#snd').checked)return;off(n);const c=ac(),t=c.currentTime,g=c.createGain(),f=c.createBiquadFilter();f.type='lowpass';f.frequency.value=2800;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.2*v,t+.006);g.gain.exponentialRampToValueAtTime(.0005,t+3.5);f.connect(g);g.connect(c.destination);const hz=440*2**((n-69)/12);vo[n]={g,os:[['triangle',1,1],['sine',2,.35],['sine',3,.12]].map(([w,m,a])=>{const o=c.createOscillator(),k=c.createGain();o.type=w;o.frequency.value=hz*m;k.gain.value=a;o.connect(k);k.connect(f);o.start(t);o.stop(t+3.6);return o})}}
+function off(n){const x=vo[n];if(!x)return;const t=AC.currentTime;x.g.gain.cancelScheduledValues(t);x.g.gain.setValueAtTime(Math.max(x.g.gain.value,.0005),t);x.g.gain.exponentialRampToValueAtTime(.0005,t+.25);x.os.forEach(o=>{try{o.stop(t+.3)}catch(e){}});delete vo[n]}
+const play=(v,d=900)=>{v.forEach(n=>on(n));setTimeout(()=>v.forEach(n=>{if(!virt.has(n)&&!midi.has(n))off(n)}),d)};
+/* reconhecimento */
+function detect(h){const ps=[...new Set(h.map(n=>n%12))];if(ps.length<3)return null;const k=a=>[...a].sort((x,y)=>x-y).join(),b=h[0]%12;
+for(const e of[st.ext,7-st.ext]){const c=field(e).find(c=>k(c.pcs)==k(ps));if(c)return{name:c.name+(b!=c.root?'/'+nm(b):''),rom:c.rom,d:c.d,inf:1}}
+for(const r of[b,...ps.filter(p=>p!=b)]){const q=Q[k(ps.map(p=>(p-r+12)%12))];if(q)return{name:nm(r)+q[0]+(b!=r?'/'+nm(b):''),inf:0}}
+return{name:'?',inf:0}}
+function ctr(r){$$('.nd').forEach(n=>n.classList.toggle('on',!!(r&&r.inf&&+n.dataset.d==r.d)));const a=$('#cm'),s=$('#cs');
+if(!r){a.textContent='Toque um acorde';s.textContent='ou toque num acorde da roda';a.style.fill=s.style.fill='var(--mu)';return}
+a.textContent=r.name;if(r.inf){const c='var(--'+fnOf(r.d)[0].replace('S','S')+')';a.style.fill=s.style.fill='var(--'+fnOf(r.d)+')';s.textContent=r.rom+' · '+FNL[fnOf(r.d)]}else{a.style.fill=s.style.fill='var(--X)';s.textContent='fora do campo'}}
+function upd(){const h=held();$$('#pn [data-n]').forEach(k=>k.classList.toggle('on',h.includes(+k.dataset.n)));ctr(detect(h));
+clearTimeout(lt);lt=setTimeout(()=>{const h2=held(),r=detect(h2);if(!h2.length)last='';else if(r&&r.name!=last){last=r.name;LG.push({...r,v:h2});if(LG.length>24)LG.shift();logUI()}},400);chk(h)}
+const tg=n=>{if(virt.has(n)){virt.delete(n);off(n)}else{virt.add(n);on(n)}upd()};
+function setChord(p){virt.forEach(off);virt.clear();vc(p).forEach(n=>{virt.add(n);on(n)});upd()}
+/* teclado */
+(function(){let wi=0;for(let n=48;n<=72;n++){const pc=n%12,k=document.createElement('div');k.dataset.n=n;
+if(![1,3,6,8,10].includes(pc)){k.className='w';k.style.left=wi*100/15+'%';k.style.width=100/15+'%';if(!pc)k.innerHTML='<i>C'+(n/12-1)+'</i>';wi++}else{k.className='b';k.style.left=(wi*100/15-2.3)+'%';k.style.width='4.6%'}$('#pn').append(k)}})();
+$('#pn').addEventListener('pointerdown',e=>{const k=e.target.closest('[data-n]');if(k){e.preventDefault();tg(+k.dataset.n)}});
+$('#rl').onclick=()=>{virt.forEach(off);virt.clear();upd()};
+/* MIDI */
+if(navigator.requestMIDIAccess)navigator.requestMIDIAccess().then(m=>{const bind=()=>{const ns=[];m.inputs.forEach(i=>{ns.push(i.name);i.onmidimessage=e=>{const[s,n,v]=e.data,c=s&240;if(c==144&&v>0){midi.add(n);on(n,v/127)}else if(c==128||c==144){midi.delete(n);off(n)}else return;upd()}});const el=$('#ms');el.textContent=ns.length?'Conectado: '+ns.join(', '):'Nenhum teclado. Ligue pelo USB.';el.style.color=ns.length?'var(--S)':'var(--D)'};bind();m.onstatechange=bind}).catch(()=>{$('#ms').textContent='Permissão MIDI negada. Libere nas configurações do navegador.'});
+else $('#ms').textContent='MIDI indisponível neste navegador. Use Chrome ou Edge (no iPhone não funciona).';
+/* roda */
+function wheel(){const f=field();let h='<circle cx="180" cy="180" r="172" fill="none" stroke="var(--bd)" stroke-dasharray="2 6"/><circle cx="180" cy="180" r="118" fill="none" stroke="var(--bd)" opacity=".6"/><text x="180" y="362" class="ft">fora do campo</text><text id="cm" x="180" y="178" class="cm"></text><text id="cs" x="180" y="198" class="cs"></text>';
+ORD.forEach((d,i)=>{const a=i*2*Math.PI/7-Math.PI/2,x=180+118*Math.cos(a),y=180+118*Math.sin(a),c=f[d];h+=`<g class="nd ${fnOf(d)}" data-d="${d}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="38"/><text y="-1" class="n">${c.name}</text><text y="15" class="r">${c.rom}</text></g>`});$('#wh').innerHTML=h;ctr(detect(held()))}
+$('#wh').addEventListener('pointerdown',e=>{const n=e.target.closest('.nd');if(n)setChord(field()[+n.dataset.d].pcs)});
+/* controles */
+function seg(el,it,cur,fn){el.innerHTML='';it.forEach(([v,l])=>{const b=document.createElement('button');b.textContent=l;if(v===cur)b.className='sel';b.onclick=()=>fn(v);el.append(b)})}
+function renderAll(){$('#ti').textContent='Campo harmônico de '+nm(st.tonic)+' '+MN[st.mode];
+seg($('#md'),Object.entries(MN),st.mode,v=>{st.mode=v;renderAll()});seg($('#tn'),TK.map((t,i)=>[i,t]),st.tonic,v=>{st.tonic=v;renderAll()});
+seg($('#ex'),[[3,'Tríades'],[4,'Tétrades']],st.ext,v=>{st.ext=v;renderAll()});wheel();if(g)gUI()}
+/* exercícios */
+const EX={1:[['Campo subindo',[0,1,2,3,4,5,6,0],'Do 1º ao 7º grau e de volta ao 1º. Comece por aqui.'],['Campo descendo',[0,6,5,4,3,2,1,0],'Do 1º grau descendo até o 2º e voltando à tônica.'],['I – IV – V – I',[0,3,4,0],'A cadência mais básica: repouso, afastamento, tensão e resolução.'],['I – V – vi – IV',[0,4,5,3],'A progressão do pop moderno.'],['I – vi – IV – V',[0,5,3,4],'A progressão dos anos 50.'],['Só as tônicas',[0,2,5,0],'I, iii e vi: acordes de repouso (azul). Sinta que têm o mesmo clima.'],['Só as subdominantes',[3,1,3,0],'IV e ii: acordes de afastamento (verde).'],['Só as dominantes',[4,0,6,0],'V e vii: acordes de tensão (laranja) que pedem resolução.'],['Tensão e resolução',[4,0,4,0],'V para I, a resolução mais forte da música.'],['I – IV – I – V',[0,3,0,4],'Vai e volta da subdominante antes da tensão.'],['I – V – IV – I',[0,4,3,0],'Base de muitas músicas de louvor.'],['vi – IV – I – V',[5,3,0,4],'Pop emotivo, começando pelo vi.'],['I – ii – V – I',[0,1,4,0],'Cadência com a subdominante no ii.'],['I – iii – IV – V',[0,2,3,4],'Sobe por graus conjuntos até a tensão.']],
+2:[['ii – V – I',[1,4,0],'A cadência mais importante do jazz e da MPB.'],['I – vi – ii – V',[0,5,1,4],'Turnaround clássico: gira e volta para a tônica.'],['iii – vi – ii – V – I',[2,5,1,4,0],'Quatro quintas descendo até o repouso.'],['Círculo diatônico',[0,3,6,2,5,1,4,0],'Todos os acordes do campo em quartas ascendentes.'],['Saltos de terça',[0,2,4,6,1,3,5,0],'Pula de terça em terça pelo campo.'],['I – IV – ii – V',[0,3,1,4],'Duas subdominantes antes da dominante.'],['vi – ii – V – I',[5,1,4,0],'Começa fora da tônica e chega ao repouso.'],['I – iii – vi – IV',[0,2,5,3],'Três acordes de cores diferentes em sequência.'],['I – IV – V – IV',[0,3,4,3],'Base de rock e louvor.'],['Plagal e autêntica',[0,3,0,4,0],'I – IV – I – V – I: as duas cadências em uma.'],['Terças descendo',[0,5,3,1,6,4,2,0],'Desce de terça em terça. Ótimo para memorizar o campo.'],['Cadência andaluza',[0,6,5,4],'i – VII – VI – V. Use o campo menor natural ou harmônico.']],
+3:[['Cânone de Pachelbel',[0,4,5,2,3,0,3,4],'Oito acordes. Ouça a sequência antes de tocar.'],['Rhythm changes',[0,5,1,4,2,5,1,4],'Seção A do standard de jazz. Sem dica, só os graus.'],['ii–V–I–vi longo',[1,4,0,5,1,4,0,3,6,2,5,1,4,0],'Sequência longa que exige velocidade e memória.'],['Círculo duplo',[0,3,6,2,5,1,4,0,4,1,5,2,6,3,0],'Desce o círculo de quartas e volta por inteiro: 15 acordes.'],['Encadeando ii–V',[1,4,2,5,3,6,0],'Pares ii–V subindo pelo campo até a tônica.'],['Embaralhado',null,'Oito graus sorteados em um tom sorteado. Desafio final.']]};
+const FD={T:'repouso',S:'afastamento',D:'tensão'},LD=['','Acordes do campo e as progressões mais tocadas','Cadências, turnarounds e movimentos por quintas','Sequências longas, sem dica e em qualquer tom'];
+const best=()=>{try{return JSON.parse(localStorage.getItem('chb')||'{}')}catch(e){return{}}};
+function lvUI(){seg($('#lv'),[[1,'●○○ Iniciante'],[2,'●●○ Intermediário'],[3,'●●● Avançado']],lv,v=>{lv=v;xi=0;g=null;$('#hn').checked=v<3;lvUI();gUI()});
+const b=best();$('#sl').innerHTML=EX[lv].map((e,i)=>`<option value="${i}" ${i==xi?'selected':''}>${e[0]}${b[lv+'-'+i]?' ('+b[lv+'-'+i]+'%)':''}</option>`).join('');$('#ld').textContent=LD[lv]+'. '+EX[lv][xi][2]}
+$('#sl').onchange=e=>{xi=+e.target.value;lvUI()};
+function start(){const e=EX[lv][xi];let seq=e[1];if(!seq){seq=[];while(seq.length<8){const d=Math.floor(Math.random()*7);if(d!=seq[seq.length-1])seq.push(d)}}
+if($('#rk').checked||!e[1]){st.tonic=Math.floor(Math.random()*12)}g={seq,i:0,hit:0,err:0,t0:Date.now(),lock:held().length>0,le:''};renderAll()}
+$('#go').onclick=start;$('#hn').onchange=()=>g&&gUI();
+const pulse=d=>$$('.nd').forEach(n=>n.classList.toggle('pl',+n.dataset.d==d));
+function gUI(){const el=$('#gm');if(!g){el.innerHTML='';pulse(-1);return}const f=field();
+if(g.done){const r=g.res;el.innerHTML=`<div class="big" style="text-align:center;margin-top:12px">${'★'.repeat(r.s)+'☆'.repeat(3-r.s)}</div><p style="text-align:center">Precisão de ${r.a}%: ${g.hit} acertos, ${g.err} erros, ${r.tm}s.${g.nb?' Novo recorde!':''} Maior sequência: ${g.mx||0}.</p><p style="text-align:center;font-weight:700">${['Bom começo! Repita para fixar os graus.','Muito bem! Você está pegando o jeito.','Excelente! Hora de subir de nível ou trocar de tom.'][r.s-1]}</p><div class="row"><button class="pri" id="rp">Repetir</button><button id="nx">Próximo exercício</button></div>`;$('#rp').onclick=start;$('#nx').onclick=()=>{xi=(xi+1)%EX[lv].length;lvUI();start()};pulse(-1);return}
+const t=f[g.seq[g.i]],hn=$('#hn').checked;
+el.innerHTML=`<div class="chips">${g.seq.map((d,i)=>`<span class="ch ${fnOf(d)} ${i<g.i?'dn':i==g.i?'cu':''}">${f[d].rom}<i>${fnOf(d)}</i></span>`).join('')}</div><div id="tg"><small>Acorde ${g.i+1} de ${g.seq.length} · tom de ${nm(st.tonic)}</small><div class="big" style="${hn?'color:var(--'+fnOf(t.d)+')':''}">${hn?t.name:t.rom}</div><small>${hn?t.rom+' · '+FNL[fnOf(t.d)]+' ('+FD[fnOf(t.d)]+')':'Descubra o acorde deste grau no tom atual'}</small></div><div id="cb">${g.cb>1?'🔥 '+g.cb+' acertos seguidos':''}</div><div class="row"><button id="hr">Ouvir acorde</button><button id="sp">Parar</button></div>`;
+$('#hr').onclick=()=>play(vc(t.pcs),1400);$('#sp').onclick=()=>{g=null;gUI()};pulse(hn?t.d:-1)}
+const flash=ok=>{const t=$('#tg');if(t){t.className=ok?'fg':'fr';setTimeout(()=>t.className='',350)}};
+function chk(h){if(!g||g.done)return;if(!h.length){g.lock=false;return}if(g.lock)return;const t=field()[g.seq[g.i]],ps=[...new Set(h.map(n=>n%12))];
+if(ps.length==t.pcs.length&&t.pcs.every(p=>ps.includes(p))){g.hit++;g.i++;g.cb=(g.cb||0)+1;g.mx=Math.max(g.mx||0,g.cb);g.lock=true;virt.forEach(off);virt.clear();setTimeout(upd,0);if(g.i>=g.seq.length)fin();else{gUI();flash(1)}}
+else if(ps.length>=t.pcs.length){const s=h.join();if(s!=g.le){g.le=s;g.err++;g.cb=0;const c=$('#cb');if(c)c.textContent='';flash(0)}}}
+function fin(){g.done=1;const a=Math.round(100*g.hit/(g.hit+g.err)),s=a>=90?3:a>=70?2:1,b=best(),k=lv+'-'+xi;g.res={a,s,tm:Math.round((Date.now()-g.t0)/1000)};g.nb=!b[k]||a>b[k];if(g.nb)b[k]=a;try{localStorage.setItem('chb',JSON.stringify(b))}catch(e){}lvUI();gUI()}
+/* progressão */
+function logUI(){$('#lg').innerHTML=LG.length?LG.map(e=>`<span class="ch ${e.inf?'':'x'}">${e.name}${e.rom?' · '+e.rom:''}</span>`).join(''):'<span class="mu">Os acordes que você tocar aparecem aqui.</span>'}
+$('#pc').onclick=()=>{LG=[];logUI()};$('#pp').onclick=()=>LG.forEach((e,i)=>setTimeout(()=>play(e.v,850),i*950));
+if(/Instagram|FBAN|FBAV|TikTok/i.test(navigator.userAgent))$('#wn').hidden=false;renderAll();lvUI();
+</script></body></html>
